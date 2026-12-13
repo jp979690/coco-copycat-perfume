@@ -3,6 +3,7 @@
 At most 800 characters: an original inspired-by blend from the public
 notes — citrus top, rose-jasmine-lychee heart, patchouli base — with
 exact drops a beginner can mix at home.
+Revised after a first run to add the maceration and patch-test steps.
 """
 
 import os
